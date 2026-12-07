@@ -4,6 +4,14 @@ Sistema de gestión documental con firma digital para Recursos Humanos.
 
 Desarrollado para el [Hackathon CubePath 2026](https://github.com/midudev/hackaton-cubepath-2026) por [@clix002](https://github.com/clix002).
 
+## Capturas
+
+![Editor de documentos con Fabric.js y controles de lectura y firma](docs/screenshots/editor.webp)
+
+| Inicio de sesión | Panel de RR. HH. | Seguimiento de envíos |
+| --- | --- | --- |
+| ![Formulario de acceso de Paperly](docs/screenshots/acceso.webp) | ![Panel con el resumen de documentos por estado](docs/screenshots/panel-rrhh.webp) | ![Pestañas de seguimiento y controles de lista y Kanban](docs/screenshots/seguimiento.webp) |
+
 ---
 
 ## El problema que resuelve
